@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chinmayee Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ffffff;
+    color:#0b0b0b;
+    font-family:'Poppins',sans-serif;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#970747;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    animation:fadeUp 0.8s ease;
+}
+
+.logo{
+    color:#ffffff;
+    font-weight:600;
+    font-size:22px;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:#ffffff;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+    color:#ffd6ea;
+}
+
+/* SECTION */
+.section{
+    padding:60px;
+}
+
+.heading{
+    font-size:36px;
+    color:#970747;
+    margin-bottom:30px;
+}
+
+/* ABOUT */
+.about-section{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:80px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h2{
+    color:#450432;
+    font-size:42px;
+    margin-bottom:15px;
+    animation:fadeUp 1s ease;
+}
+
+.about-text p{
+    margin-bottom:15px;
+    line-height:1.7;
+    animation:fadeUp 1.2s ease;
+}
+
+.about-img{
+    flex:1;
+    display:flex;
+    justify-content:flex-end;
+}
+
+.about-img img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #970747;
+    box-shadow:0 0 25px rgba(151,7,71,0.5);
+    animation:float 4s ease-in-out infinite;
+}
+
+/* SKILLS */
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.skills-card{
+    background:#450432;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    transition:0.4s ease;
+    color:#ffffff;
+    animation:cardFade 1s ease;
+    cursor:pointer;
+}
+
+.skills-card:hover{
+    background:#970747;
+    transform:translateY(-10px) scale(1.08) rotate(2deg);
+    animation:glow 1.5s infinite;
+}
+
+/* PROJECTS */
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.project-card{
+    background:#450432;
+    padding:20px;
+    border-radius:12px;
+    transition:0.4s ease;
+    color:#ffffff;
+    animation:cardFade 1.2s ease;
+}
+
+.project-card:hover{
+    transform:translateY(-12px) scale(1.05);
+    background:#970747;
+    animation:glow 1.5s infinite;
+}
+
+.project-card h3{
+    margin-bottom:10px;
+}
+
+.project-card p{
+    color:#f5d9ef;
+    margin-bottom:15px;
+    line-height:1.6;
+}
+
+/* EXPERIENCE */
+.exp-card{
+    background:#450432;
+    padding:25px;
+    border-radius:12px;
+    transition:0.4s ease;
+    color:#ffffff;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+    max-width:500px;
+    animation:cardFade 1.4s ease;
+}
+
+.exp-card:hover{
+    transform:translateY(-12px) scale(1.05);
+    background:#970747;
+    animation:glow 1.5s infinite;
+}
+
+.exp-card p{
+    color:#f5d9ef;
+    margin-top:8px;
+    line-height:1.5;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    background:#ffffff;
+    color:#970747;
+    padding:10px 16px;
+    border-radius:6px;
+    transition:0.3s;
+    font-weight:600;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    background:#ffd6ea;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#970747;
+    color:white;
+    margin-top:40px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+    0%{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    100%{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+@keyframes cardFade{
+    0%{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    100%{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes glow{
+    0%{
+        box-shadow:0 0 10px rgba(151,7,71,0.2);
+    }
+
+    50%{
+        box-shadow:0 0 25px rgba(151,7,71,0.6);
+    }
+
+    100%{
+        box-shadow:0 0 10px rgba(151,7,71,0.2);
+    }
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .about-section{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about-img{
+        justify-content:center;
+    }
+
+    .skills-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .project-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section{
+        padding:40px 20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Chinmayee</div>
+
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+
+    <div class="about-text">
+        <h2>Hi, I'm Chinmayee M D</h2>
+        <p>An aspiring AI And Front EndEngineer who enjoys turning ideas into intelligent solutions. I have a strong foundation in Python, Machine Learning, and Data Analysis, and I love building projects that solve real-world problems.</p>
+        <p>From developing an AI-based acne grading system using computer vision to creating a voice-controlled desktop assistant, I enjoy exploring how AI can make everyday interactions smarter and more efficient.</p>
+        <p>I’m a curious and self-driven learner who believes in learning by building. Along with technical skills, I bring strong communication, teamwork, and leadership abilities gained through hackathons and technical events.</p>
+        <P>Beyond coding, I enjoy collaborating with teams, presenting ideas, and continuously pushing myself to learn new technologies. I’m always excited to take on challenges that help me grow both technically and personally.</P>
+        <p>I’m currently looking for opportunities where I can grow, contribute, and create meaningful impact using AI and Front End Development.</p>
+        <p>Let's connect and collaborate on exciting opportunities!</p>
+    </div>
+
+    </div>
+
+    <div class="about-img">
+        <img src="image.png" alt="Chinmayee">
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+
+<h2 class="heading">My Skills</h2>
+
+<div class="skills-grid">
+
+    <div class="skills-card">Python</div>
+    <div class="skills-card">SQL</div>
+    <div class="skills-card">Power BI</div>
+    <div class="skills-card">Machine Learning</div>
+    <div class="skills-card">CNN</div>
+    <div class="skills-card">Tableau</div>
+    <div class="skills-card">HTML</div>
+    <div class="skills-card">CSS</div>
+    
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+
+<h2 class="heading">Projects</h2>
+
+<div class="project-grid">
+
+    <div class="project-card">
+        <h3>AI Acne Detection</h3>
+
+        <p>
+            Built CNN model to classify acne severity using image processing.
+        </p>
+
+        <a href="https://github.com/ChinmayeeMD/AI-AcneGradingByImages"
+        target="_blank"
+        class="btn">
+        Read More
+        </a>
+    </div>
+
+    <div class="project-card">
+        <h3>Power BI Dashboard</h3>
+
+        <p>
+            Developed dashboards to analyze KPIs and business insights.
+        </p>
+
+        <a href="https://github.com/ChinmayeeMD/DATA-ANALYTICS-PROJECT-USING-01-POWERBI"
+        target="_blank"
+        class="btn">
+        Read More
+        </a>
+    </div>
+
+    <div class="project-card">
+        <h3>Desktop Voice Assistant</h3>
+
+        <p>
+            AI assistant using voice commands for automation tasks.
+        </p>
+
+        <a href="https://github.com/ChinmayeeMD/Desktop-Voice-Assistant"
+        target="_blank"
+        class="btn">
+        Read More
+        </a>
+    </div>
+
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+
+<h2 class="heading">Experience</h2>
+
+<div class="exp-card">
+
+    <h3>Python Full Stack Intern</h3>
+
+    <p><strong>Dhee Coding Lab</strong></p>
+
+    <p>
+        Worked on AI and Full Stack Development projects using
+        Python, HTML, CSS, JavaScript, and Django.
+        Built responsive web applications and gained
+        hands-on development experience.
+    </p>
+
+    <a href="https://dheecodinglab.com/"
+    target="_blank"
+    class="btn">
+    Read More
+    </a>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+
+<h2 class="heading">Contact</h2>
+
+<p>Email: chinmayeemd68@gmail.com</p>
+<p>Phone: 9353896209</p>
+
+<a href="https://github.com/ChinmayeeMD"
+target="_blank"
+class="btn">
+Visit GitHub
+</a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Chinmayee M D</p>
+</footer>
+
+</body>
+</html>
